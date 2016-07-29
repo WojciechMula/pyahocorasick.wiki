@@ -1,0 +1,40 @@
+
+Who is using pyahocorasick?
+===========================
+
+Here are some projects that seem to use pyahocorasick:
+
+- @ErikGartner https://github.com/ErikGartner/sentimental
+- @urdvr @paultammo @estnltk https://github.com/estnltk/episode-miner
+- @dmitryfisko https://github.com/dmitryfisko/search
+- @mbonakda @hopper-project https://github.com/hopper-project/hopper-tools
+- @pombredanne @nexB https://github.com/nexB/scancode-toolkit
+
+What are other Aho-Corarisk implementations for Python to consider?
+===================================================================
+
+While **pyahocorasick** tries to be the finest and fastest Aho Corasick library
+for Python you may consider these other libraries:
+
+* `noaho`__ by Jeff Donner --- Written in C. Does not return overlapping matches.
+  Does not compile on Windows (July 2016). No support for the pickle protocol.
+
+* `acora`__ by Stefan Behnel  --- Written in Cython. Large automaton may take a
+  long time to build (July 2016) No support for a dict-like protocol to
+  associate a value to a string key.
+
+* `ahocorasick`__ by Danny Yoo --- seems unmaintained (last update in 2005) and
+  is GPL-licensed. Written in C.
+
+__ https://github.com/JDonner/NoAho
+__ https://github.com/scoder/acora
+__ https://hkn.eecs.berkeley.edu/~dyoo/python/ahocorasick/
+
+
+Do you have some background on pyahocorasick internals?
+=======================================================
+
+* Wojciech wrote this article about `different trie representations`__ as experiments while creating this module.
+
+__ http://0x80.pl/articles/trie-representation.html
+
