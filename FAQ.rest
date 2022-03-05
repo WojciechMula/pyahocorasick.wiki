@@ -8,9 +8,13 @@ Here are some projects that seem to use pyahocorasick:
 - @urdvr @paultammo @estnltk https://github.com/estnltk/episode-miner
 - @dmitryfisko https://github.com/dmitryfisko/search
 - @mbonakda @hopper-project https://github.com/hopper-project/hopper-tools
-- @pombredanne @nexB https://github.com/nexB/scancode-toolkit
 
-What are other Aho-Corarisk implementations for Python to consider?
+- @pombredanne @nexB 's https://github.com/nexB/scancode-toolkit and several related tools, such as https://github.com/nexB/license-expression/
+
+- Conda has a "feedstock" for it https://github.com/conda-forge/pyahocorasick-feedstock
+
+
+What are other Aho-Corasick implementations for Python to consider?
 ===================================================================
 
 While **pyahocorasick** tries to be the finest and fastest Aho Corasick library
